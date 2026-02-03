@@ -1,0 +1,102 @@
+/* 🌸 Pastel Theme for Apartment Maintenance Portal */
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f6f8ff;   /* soft lavender */
+    margin: 0;
+    padding: 0;
+}
+
+/* Headings */
+h1 {
+    color: #4b4e6d;
+}
+
+h2, h3 {
+    color: #6a6e99;
+}
+
+/* Text */
+p, li {
+    color: #555;
+    font-size: 15px;
+}
+
+/* Links */
+a {
+    text-decoration: none;
+    color: #7b8cff;
+    font-weight: 600;
+}
+
+a:hover {
+    color: #5f6fe3;
+}
+
+/* Horizontal line */
+hr {
+    border: none;
+    height: 1px;
+    background-color: #ddd;
+    margin: 25px 0;
+}
+
+/* Center sections */
+center {
+    margin-top: 25px;
+}
+
+/* Cards look */
+.card {
+    background-color: #ffffff;
+    padding: 20px;
+    width: 70%;
+    margin: auto;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+}
+
+/* Tables */
+table {
+    background-color: #ffffff;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+}
+
+table td, table th {
+    padding: 12px;
+}
+
+/* Inputs & Textarea */
+input[type="text"],
+textarea {
+    width: 300px;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* Buttons */
+input[type="submit"],
+button {
+    background-color: #a3c4f3;   /* pastel blue */
+    color: #2c2f4a;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+input[type="submit"]:hover,
+button:hover {
+    background-color: #90b4e8;
+}
+
+/* Images */
+img {
+    border-radius: 14px;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.08);
+}
